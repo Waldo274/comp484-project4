@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSUN Map Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CSUN Map Challenge</h1>
+        <p>How well do you know your campus?</p>
+    </header>
+
+    <main>
+        <section class="game-panel">
+            <div class="stats">
+                <div class="stat">
+                    <h3>Question</h3>
+                    <span id="question-number">1 / 5</span>
+                </div>
+
+                <div class="stat">
+                    <h3>Score</h3>
+                    <span id="score">0 / 5</span>
+                </div>
+
+                <div class="stat">
+                    <h3>Time</h3>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+
+            <div class="question">
+                <p>Double-click on the location of:</p>
+                <h2 id="location-name">Loading...</h2>
+            </div>
+
+            <div id="feedback" aria-live="polite"></div>
+
+            <div id="history"></div>
+
+            <div id="results" hidden></div>
+
+            <p>High Score: <span id="high-score">0</span>/5</p>
+
+            <button id="restart-button">Restart Game</button>
+        </section>
+
+        <section class="map-panel">
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>COMP 484 | Project 4 | Waldo Duarte</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- Load Google Maps JavaScript API -->
+    <script async
+        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAU97Dc3I2cvCxYV1YwZzX6MhsGXizcdMg&loading=async&callback=initMap">
+    </script>
+
+</body>
+</html>
